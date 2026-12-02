@@ -1,0 +1,44 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ohm",
+  "version": "1.0.0",
+  "description": "Your ohm in your coding agent: find what you kept, keep new things, write up your work, and sort it into spaces, as far as you allow.",
+  "author": {
+    "name": "ohm",
+    "url": "https://ohmmmm.com"
+  },
+  "homepage": "https://ohmmmm.com",
+  "license": "LicenseRef-ohm-Proprietary",
+  "keywords": [
+    "ohm",
+    "notes",
+    "bookmarks",
+    "knowledge",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ohm",
+        "shortDescription": "Find, keep and document in your ohm",
+        "longDescription": "ohm is where you keep things: links, notes, articles and pictures, as blocks in spaces. With this plugin, Codex can use what you kept as context, keep new things while you work, write up what was done as an article, and sort blocks into spaces, as far as you allow when you sign in. It can never delete or publish; it can only ask, and you answer in ohm.",
+        "developerName": "ohm",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://ohmmmm.com",
+        "privacyPolicyURL": "https://ohmmmm.com/privacy",
+        "defaultPrompt": [
+          "What did I keep in ohm about this?",
+          "Keep this link in my Reading space in ohm",
+          "Document what we did in ohm"
+        ],
+        "brandColor": "#013220",
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
+      }
+    }
+  }
+}

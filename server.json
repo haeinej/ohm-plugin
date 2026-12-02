@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "com.ohmmmm/ohm",
+  "title": "ohm",
+  "description": "Your ohm in any AI: find what you kept, keep new things, and sort them into spaces, as far as you allow.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ohmmmm.com",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://app.ohmmmm.com/mcp" }
+  ]
+}
