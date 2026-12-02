@@ -27,7 +27,7 @@ No agent can delete or publish anything. It can only ask, and you answer in ohm 
 
 ```
 /plugin marketplace add haeinej/ohm-plugin
-/plugin install ohm@ohm
+/plugin install ohm-spaces@ohm
 ```
 
 Then ask something like "what did I keep about websockets?". Claude Code opens ohm's sign-in the first time; reconnect any time from `/mcp` → ohm → Authenticate.
@@ -80,6 +80,8 @@ This folder is made to be its own public repository, as Figma's plugin is (`figm
 - **Claude Code:** `/plugin marketplace add haeinej/ohm-plugin`. For Anthropic's plugin directory, run `claude plugin validate . --profile directory` first.
 - **Codex:** `codex plugin marketplace add haeinej/ohm-plugin`. For OpenAI's plugin directory, upload a zip of this folder at platform.openai.com/plugins (With MCP). That needs domain verification for `app.ohmmmm.com` and a reviewer account without two-step sign-in.
 - **MCP registry:** `server.json` is ready for `mcp-publisher publish`.
+
+In Claude Code the plugin is named `ohm-spaces` (Anthropic's directory took the short name `ohm` for a look-alike of other names); in Codex it is `ohm`. Both show as ohm.
 
 Bump `version` in `.claude-plugin/plugin.json`, `.codex-plugin/plugin.json` and `server.json` together.
 

@@ -1,10 +1,15 @@
 {
   "name": "ohm",
-  "owner": { "name": "ohm", "url": "https://ohmmmm.com" },
-  "metadata": { "description": "ohm for Claude Code and Cowork." },
+  "owner": {
+    "name": "ohm",
+    "url": "https://ohmmmm.com"
+  },
+  "metadata": {
+    "description": "ohm for Claude Code and Cowork."
+  },
   "plugins": [
     {
-      "name": "ohm",
+      "name": "ohm-spaces",
       "source": "./",
       "description": "Your ohm in Claude: find what you kept, keep new things, write up your work, and sort it into spaces, as far as you allow.",
       "category": "productivity"
