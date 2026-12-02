@@ -81,17 +81,17 @@ This folder is made to be its own public repository, as Figma's plugin is (`figm
 - **Codex:** `codex plugin marketplace add haeinej/ohm-plugin`. For OpenAI's plugin directory, upload a zip of this folder at platform.openai.com/plugins (With MCP). That needs domain verification for `app.ohmmmm.com` and a reviewer account without two-step sign-in.
 - **MCP registry:** `server.json` is ready for `mcp-publisher publish`.
 
-Bump `version` in `plugin.json` and `.claude-plugin/plugin.json` together.
+Bump `version` in `.claude-plugin/plugin.json`, `.codex-plugin/plugin.json` and `server.json` together.
 
 ## What's in this folder
 
 ```
 .claude-plugin/plugin.json        Claude Code plugin
+.claude-plugin/icon.png           its icon, for the plugin directory
+.codex-plugin/plugin.json         Codex plugin (OpenAI's interface)
 .claude-plugin/marketplace.json   Claude Code marketplace (this folder)
-plugin.json                       Codex plugin (Agent Plugins schema, OpenAI's interface)
-mcp.json                          the ohm MCP server, for Codex (OAuth by dynamic registration)
 .agents/plugins/marketplace.json  Codex marketplace (this folder)
-.mcp.json                         the ohm MCP server, for Claude Code
+.mcp.json                         the ohm MCP server, for Claude Code and Codex (OAuth by dynamic registration)
 skills/                           the five skills, shared by both
 assets/                           icons
 LICENSE                           proprietary; all rights reserved

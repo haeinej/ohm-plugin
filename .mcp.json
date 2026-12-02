@@ -2,23 +2,7 @@
   "mcpServers": {
     "ohm": {
       "type": "http",
-      "url": "https://app.ohmmmm.com/mcp",
-      "_meta": {
-        "ideToolIconPath": "./assets/icon-mono.svg",
-        "ideToolIconRendersAsTemplate": true,
-        "ideToolTitles": {
-          "find": "Find in ohm",
-          "list_spaces": "List spaces",
-          "list_blocks": "List blocks",
-          "read_block": "Read a block",
-          "add_block": "Add a block",
-          "edit_own_block": "Fix a block you added",
-          "put_in_space": "Put in a space",
-          "create_space": "Make a space",
-          "place_on_board": "Place on a board",
-          "ask_first": "Ask the person"
-        }
-      }
+      "url": "https://app.ohmmmm.com/mcp"
     }
   }
 }
