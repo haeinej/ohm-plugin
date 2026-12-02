@@ -3,9 +3,28 @@
   "name": "com.ohmmmm/ohm",
   "title": "ohm",
   "description": "Your ohm in any AI: find what you kept, keep new things, and sort them into spaces, as far as you allow.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://ohmmmm.com",
   "remotes": [
-    { "type": "streamable-http", "url": "https://app.ohmmmm.com/mcp" }
+    {
+      "type": "streamable-http",
+      "url": "https://app.ohmmmm.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://app.ohmmmm.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://app.ohmmmm.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
   ]
 }

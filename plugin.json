@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ohm",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Your ohm in your coding agent: find what you kept, keep new things, write up your work, and sort it into spaces, as far as you allow.",
   "author": {
     "name": "ohm",
@@ -36,8 +36,8 @@
           "Document what we did in ohm"
         ],
         "brandColor": "#013220",
-        "composerIcon": "./assets/icon.svg",
-        "logo": "./assets/icon.svg"
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
       }
     }
   }

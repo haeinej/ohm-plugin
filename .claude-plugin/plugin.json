@@ -1,6 +1,6 @@
 {
   "name": "ohm",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Your ohm in Claude: find what you kept, keep new things, write up your work, and sort it into spaces, as far as you allow.",
   "author": {
     "name": "ohm",
@@ -9,7 +9,7 @@
   "homepage": "https://ohmmmm.com",
   "license": "LicenseRef-ohm-Proprietary",
   "privacyPolicyUrl": "https://ohmmmm.com/privacy",
-  "icon": "./assets/icon.svg",
+  "icon": "./assets/icon.png",
   "keywords": [
     "ohm",
     "notes",
