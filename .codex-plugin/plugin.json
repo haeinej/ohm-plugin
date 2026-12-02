@@ -1,6 +1,6 @@
 {
   "name": "ohm",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Your ohm in your coding agent: find what you kept, keep new things, write up your work, and sort it into spaces, as far as you allow.",
   "author": {
     "name": "ohm",
@@ -19,7 +19,7 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "ohm",
-    "shortDescription": "Find, keep and document in your ohm",
+    "shortDescription": "Find and keep in your ohm",
     "longDescription": "ohm is where you keep things: links, notes, articles and pictures, as blocks in spaces. With this plugin, Codex can use what you kept as context, keep new things while you work, write up what was done as an article, and sort blocks into spaces, as far as you allow when you sign in. It can never delete or publish; it can only ask, and you answer in ohm.",
     "developerName": "ohm",
     "category": "Productivity",
@@ -28,6 +28,7 @@
       "Write"
     ],
     "websiteURL": "https://ohmmmm.com",
+    "supportURL": "https://ohmmmm.com/support",
     "privacyPolicyURL": "https://ohmmmm.com/privacy",
     "termsOfServiceURL": "https://ohmmmm.com/terms",
     "defaultPrompt": [

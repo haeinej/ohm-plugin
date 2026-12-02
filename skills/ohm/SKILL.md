@@ -44,6 +44,4 @@ When they connected you, they chose what you may do: always See, and any of Add,
 
 ## Signing in
 
-The first time a tool is used, ohm opens in the browser. The person signs in, chooses what you may do, and presses Allow. If a tool says you're not connected or the sign-in expired, ask them to reconnect:
-- **Claude Code:** `/mcp` → ohm → Authenticate.
-- **Codex:** `codex mcp login ohm`.
+The first time a tool is used, ohm opens in the browser. The person signs in, chooses what you may do, and presses Allow. If a tool says you're not connected or the sign-in expired, ask them to reconnect ohm from their agent's MCP or connector settings, then try again.
