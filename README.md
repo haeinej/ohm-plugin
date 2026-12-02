@@ -87,13 +87,12 @@ Bump `version` in `.claude-plugin/plugin.json`, `.codex-plugin/plugin.json` and 
 
 ```
 .claude-plugin/plugin.json        Claude Code plugin
-.claude-plugin/icon.png           its icon, for the plugin directory
 .codex-plugin/plugin.json         Codex plugin (OpenAI's interface)
 .claude-plugin/marketplace.json   Claude Code marketplace (this folder)
 .agents/plugins/marketplace.json  Codex marketplace (this folder)
 .mcp.json                         the ohm MCP server, for Claude Code and Codex (OAuth by dynamic registration)
 skills/                           the five skills, shared by both
-assets/                           icons
+assets/                           icons (the directory's copy sits beside .claude-plugin/plugin.json)
 LICENSE                           proprietary; all rights reserved
 server.json                       the MCP registry entry
 ```
