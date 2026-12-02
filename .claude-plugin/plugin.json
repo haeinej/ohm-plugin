@@ -1,5 +1,6 @@
 {
   "name": "ohm",
+  "displayName": "ohm",
   "version": "1.0.2",
   "description": "Your ohm in Claude: find what you kept, keep new things, write up your work, and sort it into spaces, as far as you allow.",
   "author": {
@@ -7,8 +8,12 @@
     "url": "https://ohmmmm.com"
   },
   "homepage": "https://ohmmmm.com",
+  "repository": "https://github.com/haeinej/ohm-plugin",
+  "documentationUrl": "https://ohmmmm.com/docs/ai/connect",
+  "supportUrl": "https://ohmmmm.com/support",
   "license": "LicenseRef-ohm-Proprietary",
   "privacyPolicyUrl": "https://ohmmmm.com/privacy",
+  "termsOfServiceUrl": "https://ohmmmm.com/terms",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "ohm",
