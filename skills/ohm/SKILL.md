@@ -5,6 +5,8 @@ description: How to use the ohm tools (find, list_spaces, list_blocks, read_bloc
 
 # Using ohm
 
+**First, check where you are.** If the working folder is an ohm folder (it has an `AGENTS.md` starting "This is an ohm folder", and a `collections/` folder), don't use these tools. Work with the files as that `AGENTS.md` says: it is instant, and using both for the same block leaves conflict copies. These tools are for when there is no folder: phones, the web, or a computer without desktop sync.
+
 ohm is where this person keeps things. Each thing is a **block**: a post (short text), an article (a title and Markdown), a link (a web address with its preview), or pictures and video. Blocks sit in **spaces**, the person's own collections, each in its own colour. A block can be in several spaces, or in none. Each space and Home has a **board**, a canvas where blocks and spaces are placed.
 
 Say "space" and "block" to the person, never "channel" or "collection".

@@ -5,7 +5,7 @@ description: Tidy the person's ohm, sorting blocks into spaces, making spaces, a
 
 # Organize ohm
 
-Read the `ohm` skill first if this session hasn't used ohm yet. This needs **Organize**. If the tools refuse, tell the person they can allow it in ohm → Settings → AI apps.
+In an ohm folder (an `AGENTS.md` starting "This is an ohm folder", and `collections/`), work with its files as that `AGENTS.md` says, not these tools. Otherwise read the `ohm` skill first if this session hasn't used ohm yet. This needs **Organize**. If the tools refuse, tell the person they can allow it in ohm → Settings → AI apps.
 
 ## Steps
 

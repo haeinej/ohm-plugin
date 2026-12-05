@@ -5,7 +5,7 @@ description: Write up the work done in this session as an article in the person'
 
 # Document the work in ohm
 
-Read the `ohm` skill first if this session hasn't used ohm yet. This needs **Add**; putting it in a space they name needs the space to be one you can see.
+In an ohm folder (an `AGENTS.md` starting "This is an ohm folder", and `collections/`), work with its files as that `AGENTS.md` says, not these tools. Otherwise read the `ohm` skill first if this session hasn't used ohm yet. This needs **Add**; putting it in a space they name needs the space to be one you can see.
 
 ## Steps
 

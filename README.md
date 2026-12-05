@@ -9,6 +9,14 @@ ohm is where you keep things: links, notes, articles and pictures, as **blocks**
 
 It's the ohm MCP server (`https://app.ohmmmm.com/mcp`) plus five skills that teach the agent how to use it well.
 
+## Which one where
+
+- **On your phone and the web** (Claude, ChatGPT and Gemini apps): ohm's MCP server, as a connector. There is no folder there, so the tools are the way in.
+- **On your own computer with desktop sync on:** you don't need this plugin. Open Claude Code or Codex in your ohm folder and it works on the files directly, which is much faster. The folder's `AGENTS.md` tells the agent how. Delete only when you ask; boards are changed in the app.
+- **On a computer without the folder:** this plugin.
+
+If the plugin is installed and the agent is working in an ohm folder, its skills tell it to use the files, not the tools.
+
 ## You decide what it may do
 
 The first time the agent uses ohm, your browser opens ohm's sign-in. Sign in, choose what this agent may do, and press **Allow**:
@@ -63,7 +71,7 @@ These need no plugin. Add `https://app.ohmmmm.com/mcp` as a custom connector (Cl
 
 ## Tools
 
-`find`, `list_spaces`, `list_blocks`, `read_block`, `add_block`, `edit_own_block`, `put_in_space`, `create_space`, `place_on_board`, `ask_first`. The agent sees only the ones you allowed.
+`find`, `list_spaces`, `list_blocks`, `read_block`, `read_page`, `add_block`, `keep_parts`, `edit_own_block`, `change_format`, `put_in_space`, `create_space`, `place_on_board`, `join_cards`, `write_note`, `ask_first`, `make_public`. The agent sees only the ones you allowed.
 
 ## Privacy
 
