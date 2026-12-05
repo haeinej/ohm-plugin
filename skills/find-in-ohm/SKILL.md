@@ -5,7 +5,7 @@ description: Use what the person kept in ohm as context for the work at hand. Tr
 
 # Find it in ohm
 
-Read the `ohm` skill first if this session hasn't used ohm yet.
+In an ohm folder (an `AGENTS.md` starting "This is an ohm folder", and `collections/`), work with its files as that `AGENTS.md` says, not these tools. Otherwise read the `ohm` skill first if this session hasn't used ohm yet.
 
 ## Steps
 
