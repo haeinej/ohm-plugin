@@ -12,7 +12,7 @@ It's the ohm MCP server (`https://app.ohmmmm.com/mcp`) plus five skills that tea
 ## Which one where
 
 - **On your phone and the web** (Claude, ChatGPT and Gemini apps): ohm's MCP server, as a connector. There is no folder there, so the tools are the way in.
-- **On your own computer with desktop sync on:** you don't need this plugin. Open Claude Code or Codex in your ohm folder and it works on the files directly, which is much faster. The folder's `AGENTS.md` tells the agent how. Delete only when you ask; boards are changed in the app.
+- **On your own computer with desktop sync on:** you don't need this plugin. Open Claude Code or Codex in your ohm folder and it works on the files directly, which is much faster. The folder's `AGENTS.md` tells the agent how. It deletes only when you ask; boards can be edited there too.
 - **On a computer without the folder:** this plugin.
 
 If the plugin is installed and the agent is working in an ohm folder, its skills tell it to use the files, not the tools.
